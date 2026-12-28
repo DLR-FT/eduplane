@@ -8,12 +8,12 @@ SPDX-License-Identifier: Apache-2.0
 
 Welcome to **EDuPlane**, a Python package for *runtime-efficient trajectory planning for fixed-wing unmanned aircraft under consideration of flight performance constraints and uniform wind.*
 
-This package contains reference implementations for multiple algorithms based upon and extending the [https://lavalle.pl/papers/ChiLav07b.pdf](Dubins airplane method).
+This package contains reference implementations for multiple algorithms based upon and extending the [Dubins airplane method](https://lavalle.pl/papers/ChiLav07b.pdf).
 
 The mathematical and algorithmic framework is presented in:
 
 > S. Schopferer (2026) **Extensions to the Dubins Airplane Method - Flight Performance Constraints in Uniform Wind**  
-> (accepted for publication in IEEE TAES, preprint available at [https://arxiv.org/abs/2611.08004])
+> ([published in IEEE TAES](https://doi.org/10.1109/TAES.2026.3752426), [preprint available at arXiv](https://arxiv.org/abs/2611.08004))
 
 If you use this software in an academic context, please cite this paper.
 
